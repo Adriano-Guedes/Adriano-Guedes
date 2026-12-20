@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Adriano Guedes 👋</h1>
+<h1 align="center">Olá, eu sou o Adriano Guedes</h1>
 
 <h3 align="center">Desenvolvedor .NET Full Stack · C# · ASP.NET Core · React · Angular</h3>
 
@@ -25,14 +25,14 @@
 
 ### 💼 Onde atuei
 
-**GFT** · Desenvolvedor .NET / Full Stack · *set/2026 – dez/2026*
+**GFT** · Desenvolvedor .NET / Full Stack · *set/2026*
 <br/>Alocado em instituição financeira multinacional, no time de cadastro de clientes de fundos de investimento.
 - Endpoints REST em C#/.NET para integrar dados cadastrais entre o sistema local e a plataforma global (OAuth 2.0/JWT, SQL Server, ADO.NET)
 - Modernização de tela legada em ASMX/SOAP para Angular
 - Importação de clientes e de fundos listados na B3 via Excel e CSV, com validação por linha e relatório de inconsistências
 - Testes E2E com Playwright, Cucumber e Gherkin (BDD)
 
-**Gestqual** · Desenvolvedor .NET Full Stack Júnior (antes estagiário) · *jun/2023 – set/2026*
+**Gestqual** · Desenvolvedor .NET Full Stack (antes estagiário) · *jun/2023 – set/2026*
 <br/>Software corporativo de gestão da qualidade, com cerca de 50 empresas clientes.
 - Desenvolvimento, em dupla, do **módulo de Indicadores** com dashboards customizáveis: requisitos, modelagem do banco, backend em C#/.NET e frontend em React
 - **Importação assíncrona de planilhas** com AWS SQS, validação dos dados e relatório de falhas por e-mail
